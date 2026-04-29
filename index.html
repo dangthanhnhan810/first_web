@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu Cá Nhân</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">My Profile</div>
+            <ul class="nav-links">
+                <li><a href="#home">Trang Chủ</a></li>
+                <li><a href="#about">Về Tôi</a></li>
+                <li><a href="#skills">Kỹ Năng</a></li>
+                <li><a href="#contact">Liên Hệ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <img src="https://via.placeholder.com/200" alt="Ảnh Đại Diện" class="avatar">
+                <h1>Xin Chào! 👋</h1>
+                <p class="intro-text">Tôi là một nhà phát triển web đam mê học hỏi</p>
+                <button class="btn" onclick="smoothScroll('#about')">Tìm Hiểu Thêm</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Về Tôi</h2>
+            <div class="about-content">
+                <p>Xin chào, tôi là một lập trình viên trẻ đam mê công nghệ và sáng tạo. Tôi yêu thích xây dựng các ứng dụng web đẹp và hiệu quả.</p>
+                <p>Với kinh nghiệm làm việc trong lĩnh vực phát triển web, tôi luôn cố gắng cải thiện kỹ năng của mình hàng ngày. Tôi đức tin rằng học tập không ngừng là chìa khóa để thành công.</p>
+                <p>Khi rảnh rỗi, tôi thích đọc sách, chơi thể thao và khám phá các công nghệ mới.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Kỹ Năng Của Tôi</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>HTML & CSS</h3>
+                    <p>Xây dựng giao diện web đẹp và responsive</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>Tạo tương tác động trên trang web</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Responsive Design</h3>
+                    <p>Thiết kế phù hợp với tất cả thiết bị</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 88%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Liên Hệ Với Tôi</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <input type="text" placeholder="Tên của bạn" required>
+                <input type="email" placeholder="Email của bạn" required>
+                <textarea placeholder="Tin nhắn" rows="5" required></textarea>
+                <button type="submit" class="btn btn-submit">Gửi Tin Nhắn</button>
+            </form>
+            <div class="social-links">
+                <a href="#" class="social-icon">📧 Email</a>
+                <a href="#" class="social-icon">💼 LinkedIn</a>
+                <a href="#" class="social-icon">🐙 GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 My Profile. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
